@@ -1,0 +1,20 @@
+name: Idea or design proposal
+description: Suggest a feature, an API, or a change to the design
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What you'd like Weftwood to do. Sketches of syntax or APIs are welcome.
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: Prior art
+      description: How other frameworks (React, Solid, Svelte, templ, Leptos, ...) handle this, if relevant.

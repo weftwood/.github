@@ -1,0 +1,23 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The smallest code, command or page that shows the problem.
+      render: go
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Weftwood commit or version, Go version, browser and OS.
+      placeholder: "weft 0.0.1-dev, go1.26.0, Firefox 159, macOS"
